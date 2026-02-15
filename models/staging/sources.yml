@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: nytaxi
+    database: arched-memory-483623-k2  # your GCP project ID
+    schema: nytaxi                     # dataset where tables live
+    tables:
+      - name: yellow_tripdata
+      - name: green_tripdata
+      - name: fhv_tripdata
